@@ -97,4 +97,5 @@ Created by **@cheryng.md**
 
 - **Threads:** [@cheryng.md](https://www.threads.com/@cheryng.md)
 - **Instagram:** [@cheryng.md](https://www.instagram.com/cheryng.md/)
-- "If this skill helped your site, please give the repo a ⭐ Star so more people can find it!"
+
+- **If this skill helped your site, please give the repo a ⭐ Star so more people can find it!**

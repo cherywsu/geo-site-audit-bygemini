@@ -1,3 +1,5 @@
+<img width="2560" height="1280" alt="Gemini_Generated_Image_c919eec6" src="https://github.com/user-attachments/assets/be4ae948-8611-431b-b2e2-4bcb17ef5b6b" />
+
 [README.md](https://github.com/user-attachments/files/36726064/README.md)
 # geo-site-audit-bygemini
 

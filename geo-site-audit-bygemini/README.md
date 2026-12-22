@@ -1,3 +1,5 @@
+<img width="2560" height="1280" alt="Gemini_Generated_Image_c919eec6" src="https://github.com/user-attachments/assets/18fcd1d4-944a-4a22-8896-2d069aad60be" />
+
 # geo-site-audit-bygemini
 
 An evidence-based **Generative Engine Optimization (GEO)** website audit skill built specifically for **Google Gemini Skills** (pure Markdown, zero executable scripts, 100% compatible with Gemini Chat).

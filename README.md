@@ -30,8 +30,7 @@ Most GEO checklists online recycle outdated SEO advice or fabricate technical sc
 │   ├── geo-anti-patterns.md           # Outdated myths and spam guardrails
 │   └── report-template.md             # Report and checklist format
 ├── README.md                          # This page
-├── LICENSE                            # MIT License
-└── Sample Audit Report.pdf            # Example report
+└── LICENSE                            # MIT License
 ```
 
 ---

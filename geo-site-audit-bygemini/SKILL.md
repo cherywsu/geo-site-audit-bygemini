@@ -63,7 +63,7 @@ Evaluate the site using the 6-pillar weighted model in `references/scoring-rubri
 5. **Multimodal and Cross-Platform Ecosystem**
 6. **Commercial Readiness and Measurement Maturity**
 
-To prevent unverified technical checks from artificially inflating or crushing a score, score only criteria with `Verified` or `Partially Observed` evidence (0-5 scale) and mark unverifiable criteria `null` (`Manual Check Needed`). Follow the exact step-by-step arithmetic and worked example in `references/scoring-rubric.md` to compute each pillar's 0-100 score, the weighted overall 0-100 score, the A+ to F letter grade, and the **Data Confidence %** (share of total rubric weight backed by observed evidence). Double-check every arithmetic step before presenting final numbers.
+To prevent unverified technical checks from artificially inflating or crushing a score, score only criteria with `Verified` or `Partially Observed` evidence (0-5 scale) and mark unverifiable criteria `null` (`Manual Check Needed`). Follow the exact step-by-step arithmetic and worked example in `references/scoring-rubric.md` to compute each pillar's 0-100 score, the weighted overall 0-100 score, the A+ to F letter grade, and the **Data Confidence %** (share of total rubric weight backed by observed evidence). Complete the Score Working table before writing any other part of the report, and double-check every arithmetic step. Then copy the final score, grade, and Data Confidence % from it everywhere they appear, so the report never shows two different versions of the same number.
 
 ### Phase 4: Run the Anti-Pattern and Risk Filter
 
@@ -74,7 +74,7 @@ Review your planned recommendations against `references/geo-anti-patterns.md`. S
 
 ### Phase 5: Deliver the Executive Report and Export Offer
 
-Follow the structure in `references/report-template.md` to present:
+Follow the structure in `references/report-template.md`. Start with the Score Working table, then present:
 
 1. **Executive Scorecard:** Overall GEO Score (0-100), Letter Grade (A+ to F), Detected Archetype, Data Confidence %, and a 2-sentence commercial verdict.
 2. **Pillar Breakdown Table:** Pillar name, weight, score, status, and one-line plain-language diagnosis.
@@ -85,6 +85,7 @@ Follow the structure in `references/report-template.md` to present:
 
 ## Gotchas
 
+- **Never write the score before the maths.** A score written first is a guess. If a number in the scorecard, table, or exported file differs from the Score Working, correct it to match the Score Working.
 - **Never pretend you fetched raw HTML if you only saw search snippets.** State clearly when an observation comes from indexed snippets vs. direct inspection, and place raw-code checks (HTML-rendered JSON-LD, JS-disabled rendering, HTTP headers) under `Manual Check Needed`.
 - **Never penalize a brand for missing irrelevant platforms.** A Hong Kong neighborhood bakery does not need G2 reviews or GitHub Discussions; a B2B SaaS startup does not need OpenRice. Always filter checks through the Phase 1 archetype.
 - **Avoid "one-prompt" overconfidence.** Because AI citations fluctuate heavily day-to-day, frame live search observations as directional snapshots and teach the user to measure multi-run Share of Model and Search Console AI trends over time.

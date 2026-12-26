@@ -41,18 +41,18 @@ Most GEO checklists online recycle outdated SEO advice or fabricate technical sc
 
 ## How to Install in Google Gemini
 
-1. **Download the skill:** [geo-site-audit-bygemini.zip](https://github.com/cherywsu/geo-site-audit-bygemini/raw/main/geo-site-audit-bygemini.zip). Don't unzip it.
-2. **Upload it:** open [Google Gemini](https://gemini.google.com), go to **Skills**, choose to upload a new skill, and select the ZIP.
+1. **Download the skill:** [geo-site-audit-bygemini.zip](https://github.com/cherywsu/geo-site-audit-bygemini/raw/main/geo-site-audit-bygemini.zip). Don't unzip it. If your computer unzips it for you, upload the unzipped folder instead.
+2. **Upload it:** on a computer, open [Google Gemini](https://gemini.google.com), go to **Settings → Skills → Upload**, and select the ZIP. (The phone app can't upload skills.)
 3. **Run it:** start a new chat, paste your website link, and ask for a GEO audit. You can copy a prompt below.
 
-> **Please use the link in step 1.** The green **Code → Download ZIP** button also packs this page and the sample report, so the skill sits one folder too deep.
+> **Please use the link in step 1.** The green **Code → Download ZIP** button packs the whole page, so Gemini will say **"SKILL.md file is missing"**.
 
 **Already have an older version?** Delete it in Gemini first, then upload the new ZIP.
 
 ### 繁體中文安裝步驟
 
-1. **下載：** 撳 [geo-site-audit-bygemini.zip](https://github.com/cherywsu/geo-site-audit-bygemini/raw/main/geo-site-audit-bygemini.zip)，唔使解壓。
-2. **上載：** 打開 [Google Gemini](https://gemini.google.com)，去 **Skills**，揀上載新 skill，再揀個 ZIP。
+1. **下載：** 撳 [geo-site-audit-bygemini.zip](https://github.com/cherywsu/geo-site-audit-bygemini/raw/main/geo-site-audit-bygemini.zip)，唔使解壓。如果電腦自動解壓咗，上載個資料夾都得。
+2. **上載：** 用電腦打開 [Google Gemini](https://gemini.google.com)，去 **Settings → Skills → Upload**，再揀個 ZIP。（手機 app 上載唔到。）
 3. **開始：** 開個新對話，貼上你個網站連結，叫佢做 GEO 體檢。下面有現成指令可以直接抄。
 
 ---

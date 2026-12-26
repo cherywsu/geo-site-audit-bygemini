@@ -4,17 +4,38 @@ Adapt all headings and prose to match the user's input language (English or natu
 
 ## Output Structure
 
+Write the sections in this exact order. The Score Working comes first because the scorecard must copy its totals. Never write a score, grade, or Data Confidence % before the Score Working is finished.
+
+### 0. Score Working
+
+Fill in one row per pillar, then the totals. Use the formula in `references/scoring-rubric.md`.
+
+| Pillar | Weight | Criterion scores | Average (0-5) | Pillar score (/100) | Points | Confidence points |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| 1. Technical | XX | [x, x, x, null] | X.XXX | XX.X | XX.XX | XX.XX |
+| 2. Entity | XX | [x, x, null] | ... | ... | ... | ... |
+| 3. Answers | XX | [x, x, x, x] | ... | ... | ... | ... |
+| 4. Off-Site | XX | [x, x, x] | ... | ... | ... | ... |
+| 5. Multimodal | XX | [x, x, x] | ... | ... | ... | ... |
+| 6. Commercial | XX | [x, x, null] | ... | ... | ... | ... |
+
+- **FINAL SCORE:** `XX.X / 100`
+- **FINAL GRADE:** `[A+ to F]`
+- **FINAL DATA CONFIDENCE:** `XX.X% ([High / Moderate / Preliminary])`
+
 ### 1. Executive Scorecard
 
-Present a compact summary block at the very top:
+Present a compact summary block. Copy the three FINAL values exactly as written above. Do not recalculate, round again, or add a second version such as "exact unrounded":
 
 - **Target URL:** `[URL]`
 - **Detected Archetype:** `[Local/SME | E-commerce/Retail | B2B/SaaS | Creator/Personal Brand]`
-- **Overall GEO Score:** `[XX / 100]` | **Grade:** `[A+ to F]`
-- **Data Confidence:** `[XX%] ([High / Moderate / Preliminary])`
+- **Overall GEO Score:** `[XX.X / 100]` | **Grade:** `[A+ to F]`
+- **Data Confidence:** `[XX.X%] ([High / Moderate / Preliminary])`
 - **Commercial Verdict:** 2 crisp sentences summarizing how AI engines currently perceive this site, the biggest business risk, and the highest-leverage opportunity.
 
 ### 2. Pillar Breakdown Table
+
+Copy each pillar score from the Score Working.
 
 | Pillar | Weight | Score (/100) | Evidence Status | One-Line Diagnosis |
 | :--- | :---: | :---: | :---: | :--- |
@@ -52,5 +73,7 @@ List only the items that could not be verified externally, with exact instructio
 - [ ] **10-Run Incognito Share of Model Test:** Open temporary/incognito sessions in ChatGPT, Gemini, and Perplexity, run 5 to 10 real buyer prompts, and record brand mentions, cited sources, and inaccuracies.
 
 ### 6. Shareable Export Offer
+
+When exporting to a file, copy the FINAL values and pillar scores from the Score Working. Do not calculate them again. In the exported file, the Executive Scorecard may go first and the Score Working may go at the end. Before finishing, check that the score, grade, and Data Confidence % are identical everywhere they appear in the chat and the file.
 
 Close with a direct, single-line offer to export this audit into a clean downloadable file (`.md`, `.docx`, or `.pdf`) or generate ready-to-paste assets (such as an About Page rewrite, HTML-ready JSON-LD snippet, or a 30-day team checklist).

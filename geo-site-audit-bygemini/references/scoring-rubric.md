@@ -68,13 +68,20 @@ Select the weight profile matching the site's primary business model from Phase 
 
 ## 4. Exact Calculation Formula (No Scripts Needed)
 
-Compute every value step-by-step and round final percentages to 1 decimal place:
+Finish this whole calculation before writing any score in the report. Follow these rounding rules so there is only ever one final number:
+
+- Keep averages to 3 decimal places, and Points and Confidence points to 2 decimal places.
+- Use those values for the totals. Do not add up numbers already rounded to 1 decimal place.
+- Round only the final score, the pillar scores, and the final Data Confidence % to 1 decimal place (a second decimal of 5 or more rounds up).
+- Choose the grade from the final rounded score.
 
 1. **Pillar Score (0-100):** Average only the observed criteria (0-5) in that pillar, divide by 5, and multiply by 100.
    - Formula: `pillar_score = (sum(observed_scores) / count(observed_scores)) / 5 * 100`
    - If zero criteria are observed in a pillar, mark that pillar `Manual Check Needed` and exclude its weight from Step 2.
 2. **Overall Observed GEO Score (0-100):**
-   - Formula: `overall_score = sum(pillar_score * pillar_weight) / sum(observed_pillar_weights)`
+   - For each observed pillar: `points = average / 5 * pillar_weight`
+   - Formula: `overall_score = sum(points) / sum(observed_pillar_weights) * 100`
+   - When every pillar is observed, the weights add up to 100, so the overall score is simply the sum of the points.
 3. **Data Confidence % (0-100):**
    - For each pillar: `pillar_confidence = (count(observed_criteria) / total_criteria_in_pillar) * pillar_weight`
    - Total: `data_confidence = sum(pillar_confidence)` across all 6 pillars.
@@ -86,15 +93,18 @@ Compute every value step-by-step and round final percentages to 1 decimal place:
 
 Suppose a B2B / SaaS site receives these criterion scores (`null` = Manual Check Needed):
 
-- Pillar 1 (weight 20): `[4, 3, 4, null]` -> avg `11/3 = 3.667` -> score `73.3`; confidence `(3/4) * 20 = 15.0`
-- Pillar 2 (weight 20): `[4, 3, null]` -> avg `7/2 = 3.5` -> score `70.0`; confidence `(2/3) * 20 = 13.3`
-- Pillar 3 (weight 25): `[3, 4, 4, 2]` -> avg `13/4 = 3.25` -> score `65.0`; confidence `(4/4) * 25 = 25.0`
-- Pillar 4 (weight 20): `[3, 2, 3]` -> avg `8/3 = 2.667` -> score `53.3`; confidence `(3/3) * 20 = 20.0`
-- Pillar 5 (weight 5): `[2, 3, 4]` -> avg `9/3 = 3.0` -> score `60.0`; confidence `(3/3) * 5 = 5.0`
-- Pillar 6 (weight 10): `[4, 3, null]` -> avg `7/2 = 3.5` -> score `70.0`; confidence `(2/3) * 10 = 6.7`
+| Pillar | Weight | Criterion scores | Average (0-5) | Pillar score (/100) | Points | Confidence points |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| 1 | 20 | [4, 3, 4, null] | 11/3 = 3.667 | 73.3 | 14.67 | 3/4 * 20 = 15.00 |
+| 2 | 20 | [4, 3, null] | 7/2 = 3.500 | 70.0 | 14.00 | 2/3 * 20 = 13.33 |
+| 3 | 25 | [3, 4, 4, 2] | 13/4 = 3.250 | 65.0 | 16.25 | 4/4 * 25 = 25.00 |
+| 4 | 20 | [3, 2, 3] | 8/3 = 2.667 | 53.3 | 10.67 | 3/3 * 20 = 20.00 |
+| 5 | 5 | [2, 3, 4] | 9/3 = 3.000 | 60.0 | 3.00 | 3/3 * 5 = 5.00 |
+| 6 | 10 | [4, 3, null] | 7/2 = 3.500 | 70.0 | 7.00 | 2/3 * 10 = 6.67 |
 
-- **Overall Score:** `(73.3*20 + 70.0*20 + 65.0*25 + 53.3*20 + 60.0*5 + 70.0*10) / 100 = 65.6 / 100` -> **Grade: C+**
-- **Data Confidence:** `15.0 + 13.3 + 25.0 + 20.0 + 5.0 + 6.7 = 85.0%` -> **High Confidence**
+- **FINAL SCORE:** `14.67 + 14.00 + 16.25 + 10.67 + 3.00 + 7.00 = 65.59` -> `65.6 / 100`
+- **FINAL GRADE:** `C+`
+- **FINAL DATA CONFIDENCE:** `15.00 + 13.33 + 25.00 + 20.00 + 5.00 + 6.67 = 85.00` -> `85.0% (High Confidence)`
 
 ## 5. Letter Grade Mapping
 

@@ -24,17 +24,15 @@ Most GEO checklists online recycle outdated SEO advice or fabricate technical sc
 ## Repository Structure
 
 ```text
-├── README.md                              # This page
-├── geo-site-audit-bygemini.zip            # Ready to upload to Gemini
-├── Sample Audit Report.pdf                # Example report
-└── geo-site-audit-bygemini/               # The skill itself (same files as the ZIP)
-    ├── SKILL.md                           # Main workflow and rules
-    ├── README.md
-    ├── LICENSE                            # MIT License
-    └── references/
-        ├── scoring-rubric.md              # 6-pillar weights, formula, A+ to F grades
-        ├── geo-anti-patterns.md           # Outdated myths and spam guardrails
-        └── report-template.md             # Report and checklist format
+├── SKILL.md                           # Main workflow and rules
+├── references/
+│   ├── scoring-rubric.md              # 6-pillar weights, formula, A+ to F grades
+│   ├── geo-anti-patterns.md           # Outdated myths and spam guardrails
+│   └── report-template.md             # Report and checklist format
+├── README.md                          # This page
+├── LICENSE                            # MIT License
+├── geo-site-audit-bygemini.zip        # The skill only, ready to upload to Gemini
+└── Sample Audit Report.pdf            # Example report
 ```
 
 ---
@@ -45,7 +43,7 @@ Most GEO checklists online recycle outdated SEO advice or fabricate technical sc
 2. **Upload it:** on a computer, open [Google Gemini](https://gemini.google.com), go to **Settings → Skills → Upload**, and select the ZIP. (The phone app can't upload skills.)
 3. **Run it:** start a new chat, paste your website link, and ask for a GEO audit. You can copy a prompt below.
 
-> **Please use the link in step 1.** The green **Code → Download ZIP** button packs the whole page, so Gemini will say **"SKILL.md file is missing"**.
+> **Used the green Code → Download ZIP button?** Unzip it first, then upload the unzipped folder to Gemini. If Gemini says **"SKILL.md file is missing"**, use the ZIP in step 1 instead.
 
 **Already have an older version?** Delete it in Gemini first, then upload the new ZIP.
 
@@ -54,6 +52,8 @@ Most GEO checklists online recycle outdated SEO advice or fabricate technical sc
 1. **下載：** 撳 [geo-site-audit-bygemini.zip](https://github.com/cherywsu/geo-site-audit-bygemini/raw/main/geo-site-audit-bygemini.zip)，唔使解壓。如果電腦自動解壓咗，上載個資料夾都得。
 2. **上載：** 用電腦打開 [Google Gemini](https://gemini.google.com)，去 **Settings → Skills → Upload**，再揀個 ZIP。（手機 app 上載唔到。）
 3. **開始：** 開個新對話，貼上你個網站連結，叫佢做 GEO 體檢。下面有現成指令可以直接抄。
+
+> **撳咗綠色 Code → Download ZIP？** 先解壓，再上載成個資料夾。如果 Gemini 話搵唔到 SKILL.md，就用返第 1 步個 ZIP。
 
 ---
 
@@ -84,14 +84,14 @@ Each website is graded from **0 to 100 (A+ to F)** across six weighted pillars:
 | **5. Multimodal & Cross-Platform Ecosystem** | YouTube/video transcripts & chapters, visual alt text/captions, and public social search signals |
 | **6. Commercial Readiness & Measurement** | Pricing/attribute clarity, high-intent conversion paths, Search Console AI tracking, and Share of Model |
 
-Pillar weights automatically shift by archetype (`local_sme`, `ecommerce`, `b2b_saas`, `creator_media`). See [`references/scoring-rubric.md`](geo-site-audit-bygemini/references/scoring-rubric.md) for the exact weight matrix, step-by-step calculation formula, and worked example.
+Pillar weights automatically shift by archetype (`local_sme`, `ecommerce`, `b2b_saas`, `creator_media`). See [`references/scoring-rubric.md`](references/scoring-rubric.md) for the exact weight matrix, step-by-step calculation formula, and worked example.
 
 ---
 
 ## Disclaimer & License
 
 - Public web audits provide directional visibility insights; always complete the included **5-Minute Manual Verification Checklist** (such as Google Search Console AI metrics, DevTools JS-disabled checks, and raw HTML validation) before making major engineering investments.
-- Released under the [MIT License](geo-site-audit-bygemini/LICENSE). Feel free to fork, customize, and share with attribution.
+- Released under the [MIT License](LICENSE). Feel free to fork, customize, and share with attribution.
 
 ---
 

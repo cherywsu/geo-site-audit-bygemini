@@ -1,6 +1,5 @@
 <img width="2560" height="1280" alt="Gemini_Generated_Image_c919eec6" src="https://github.com/user-attachments/assets/be4ae948-8611-431b-b2e2-4bcb17ef5b6b" />
 
-[README.md](https://github.com/user-attachments/files/36726064/README.md)
 # geo-site-audit-bygemini
 
 An evidence-based **Generative Engine Optimization (GEO)** website audit skill built specifically for **Google Gemini Skills** (pure Markdown, zero executable scripts, 100% compatible with Gemini Chat).
@@ -25,31 +24,36 @@ Most GEO checklists online recycle outdated SEO advice or fabricate technical sc
 ## Repository Structure
 
 ```text
-geo-site-audit-bygemini/
-├── README.md                          # Overview and Gemini Skills setup guide
-├── SKILL.md                           # Main Gemini skill workflow and rules
-├── LICENSE                            # MIT License
-├── .gitignore                         # Clean defaults for macOS & editors
-└── references/
-    ├── scoring-rubric.md              # 6-pillar weighted model, exact formula, A+ to F grades
-    ├── geo-anti-patterns.md           # Outdated myths & spam guardrails
-    └── report-template.md             # Standardized executive report & checklist format
+├── README.md                              # This page
+├── geo-site-audit-bygemini.zip            # Ready to upload to Gemini
+├── Sample Audit Report.pdf                # Example report
+└── geo-site-audit-bygemini/               # The skill itself (same files as the ZIP)
+    ├── SKILL.md                           # Main workflow and rules
+    ├── README.md
+    ├── LICENSE                            # MIT License
+    └── references/
+        ├── scoring-rubric.md              # 6-pillar weights, formula, A+ to F grades
+        ├── geo-anti-patterns.md           # Outdated myths and spam guardrails
+        └── report-template.md             # Report and checklist format
 ```
 
 ---
 
-## How to Install & Run in Google Gemini (Skills Only)
+## How to Install in Google Gemini
 
-This repository is packaged to be uploaded and run directly as a **Gemini Skill**:
+1. **Download the skill:** [geo-site-audit-bygemini.zip](https://github.com/cherywsu/geo-site-audit-bygemini/raw/main/geo-site-audit-bygemini.zip). Don't unzip it.
+2. **Upload it:** open [Google Gemini](https://gemini.google.com), go to **Skills**, choose to upload a new skill, and select the ZIP.
+3. **Run it:** start a new chat, paste your website link, and ask for a GEO audit. You can copy a prompt below.
 
-1. **Download the Skill Package:**
-   - Click the green **`<> Code`** button at the top of this repository and select **`Download ZIP`** (or clone the repo locally).
-2. **Upload as a Skill in Google Gemini:**
-   - Open [Google Gemini](https://gemini.google.com) and navigate to your **Skills** section.
-   - Choose to **upload / import a new skill** and select the downloaded `.zip` package (or the unzipped `geo-site-audit-bygemini/` folder) so that `SKILL.md` and `references/` remain intact together.
-   - Confirm that the skill **`geo-site-audit-bygemini`** is saved and enabled.
-3. **Run an Audit in Any Gemini Chat:**
-   - Start a chat in Gemini, paste any website URL, and ask for a GEO audit (see example prompts below). Gemini will automatically trigger the skill, read the rubric and guardrails, run live web checks, and calculate your weighted score.
+> **Please use the link in step 1.** The green **Code → Download ZIP** button also packs this page and the sample report, so the skill sits one folder too deep.
+
+**Already have an older version?** Delete it in Gemini first, then upload the new ZIP.
+
+### 繁體中文安裝步驟
+
+1. **下載：** 撳 [geo-site-audit-bygemini.zip](https://github.com/cherywsu/geo-site-audit-bygemini/raw/main/geo-site-audit-bygemini.zip)，唔使解壓。
+2. **上載：** 打開 [Google Gemini](https://gemini.google.com)，去 **Skills**，揀上載新 skill，再揀個 ZIP。
+3. **開始：** 開個新對話，貼上你個網站連結，叫佢做 GEO 體檢。下面有現成指令可以直接抄。
 
 ---
 
@@ -80,14 +84,14 @@ Each website is graded from **0 to 100 (A+ to F)** across six weighted pillars:
 | **5. Multimodal & Cross-Platform Ecosystem** | YouTube/video transcripts & chapters, visual alt text/captions, and public social search signals |
 | **6. Commercial Readiness & Measurement** | Pricing/attribute clarity, high-intent conversion paths, Search Console AI tracking, and Share of Model |
 
-Pillar weights automatically shift by archetype (`local_sme`, `ecommerce`, `b2b_saas`, `creator_media`). See [`references/scoring-rubric.md`](references/scoring-rubric.md) for the exact weight matrix, step-by-step calculation formula, and worked example.
+Pillar weights automatically shift by archetype (`local_sme`, `ecommerce`, `b2b_saas`, `creator_media`). See [`references/scoring-rubric.md`](geo-site-audit-bygemini/references/scoring-rubric.md) for the exact weight matrix, step-by-step calculation formula, and worked example.
 
 ---
 
 ## Disclaimer & License
 
 - Public web audits provide directional visibility insights; always complete the included **5-Minute Manual Verification Checklist** (such as Google Search Console AI metrics, DevTools JS-disabled checks, and raw HTML validation) before making major engineering investments.
-- Released under the [MIT License](LICENSE). Feel free to fork, customize, and share with attribution.
+- Released under the [MIT License](geo-site-audit-bygemini/LICENSE). Feel free to fork, customize, and share with attribution.
 
 ---
 

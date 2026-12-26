@@ -41,7 +41,7 @@ Most GEO checklists online recycle outdated SEO advice or fabricate technical sc
 
 ## How to Install in Google Gemini
 
-1. **Download the skill:** [geo-site-audit-bygemini.zip](https://github.com/cherywsu/geo-site-audit-bygemini/releases/latest/download/geo-site-audit-bygemini.zip). If your computer unzips it for you, upload the unzipped folder instead.
+1. **Download the skill:** [geo-site-audit-bygemini.zip](https://github.com/cherywsu/geo-site-audit/releases/latest/download/geo-site-audit-bygemini.zip). The green **Code → Download ZIP** button works too. If your computer unzips it for you, upload the unzipped folder instead.
 2. **Upload it:** on a computer, open [Google Gemini](https://gemini.google.com), open **Skills**, then click **Create → Upload** and select the ZIP. When the skill opens, click **Create** to save it. (The phone app can't upload skills.)
 3. **Run it:** start a new chat, paste your website link, and ask for a GEO audit. You can copy a prompt below.
 
@@ -51,15 +51,13 @@ Most GEO checklists online recycle outdated SEO advice or fabricate technical sc
 
 Download the same ZIP from step 1, open **Upload skill** in Copilot, choose the ZIP, and click **Upload**.
 
-> **Please don't use the green Code → Download ZIP button for Copilot.** GitHub adds "-main" to the folder name, and Copilot only accepts a folder that matches the skill name.
-
 ### 繁體中文安裝步驟
 
-1. **下載：** [geo-site-audit-bygemini.zip](https://github.com/cherywsu/geo-site-audit-bygemini/releases/latest/download/geo-site-audit-bygemini.zip)。如果電腦自動解壓咗，上載個資料夾都得。
+1. **下載：** [geo-site-audit-bygemini.zip](https://github.com/cherywsu/geo-site-audit/releases/latest/download/geo-site-audit-bygemini.zip)。撳綠色 **Code → Download ZIP** 都得。如果電腦自動解壓咗，上載個資料夾都得。
 2. **上載：** 用電腦打開 [Google Gemini](https://gemini.google.com)，入 **Skills**，撳 **Create → Upload**，再揀個 ZIP。見到個 skill 打開咗，撳 **Create** 儲存。（手機 app 上載唔到。）
 3. **開始：** 開個新對話，貼上你個網站連結，叫佢做 GEO 體檢。下面有現成指令可以直接抄。
 
-**用 Microsoft Copilot？** 下載第 1 步同一個 ZIP，喺 Copilot 打開 **Upload skill**，揀個 ZIP，再撳 **Upload**。唔好用綠色 **Code → Download ZIP**，因為 GitHub 會喺資料夾名加咗「-main」，Copilot 唔收。
+**用 Microsoft Copilot？** 下載第 1 步同一個 ZIP，喺 Copilot 打開 **Upload skill**，揀個 ZIP，再撳 **Upload**。
 
 ---
 

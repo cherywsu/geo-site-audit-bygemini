@@ -8,6 +8,10 @@ Upload this skill into Google Gemini, paste any website URL, and get a deep, com
 
 > **繁體中文簡介**：這是一套專為 **Google Gemini Skills** 設計的網站 GEO（生成式引擎優化）專業體檢技能（純 Markdown 架構，不含任何程式碼或腳本，完全兼容 Gemini 對話環境）。將此 Skill 上載到 Gemini 後，只要貼上任何網站連結，Gemini 便會透過即時搜尋檢視公開資料，按你的商業模式自動調整評分權重，提供 0-100 分評級、數據可信度、5 大高回報快速改善建議，以及避坑指南。支援英文及廣東話／繁體中文輸出。
 
+**Where you can install it:** uploads successfully to **Google Gemini** and **Microsoft Copilot**. It was written for Gemini, so results in Copilot may differ. It uses the common `SKILL.md` format, so other AI apps that support skills may accept it too, but those are not tested yet.
+
+**可以喺邊度用：** 已成功上載到 **Google Gemini** 同 **Microsoft Copilot**。呢個 skill 係為 Gemini 而寫，所以 Copilot 嘅結果可能有少少唔同。其他支援 `SKILL.md` 嘅 AI 都可以試，但暫時未測試。
+
 ---
 
 ## Why This Repo Exists
@@ -37,17 +41,25 @@ Most GEO checklists online recycle outdated SEO advice or fabricate technical sc
 
 ## How to Install in Google Gemini
 
-1. **Download the skill:** [click here to download the ZIP](https://github.com/cherywsu/geo-site-audit-bygemini/archive/refs/heads/main.zip). The green **Code → Download ZIP** button gives you the same file. If your computer unzips it for you, upload the unzipped folder instead.
+1. **Download the skill:** [geo-site-audit-bygemini.zip](https://github.com/cherywsu/geo-site-audit-bygemini/releases/latest/download/geo-site-audit-bygemini.zip). If your computer unzips it for you, upload the unzipped folder instead.
 2. **Upload it:** on a computer, open [Google Gemini](https://gemini.google.com), open **Skills**, then click **Create → Upload** and select the ZIP. When the skill opens, click **Create** to save it. (The phone app can't upload skills.)
 3. **Run it:** start a new chat, paste your website link, and ask for a GEO audit. You can copy a prompt below.
 
 **Already have an older version?** Delete it in Gemini first, then upload the new ZIP.
 
+### Using Microsoft Copilot?
+
+Download the same ZIP from step 1, open **Upload skill** in Copilot, choose the ZIP, and click **Upload**.
+
+> **Please don't use the green Code → Download ZIP button for Copilot.** GitHub adds "-main" to the folder name, and Copilot only accepts a folder that matches the skill name.
+
 ### 繁體中文安裝步驟
 
-1. **下載：** [撳呢度下載 ZIP](https://github.com/cherywsu/geo-site-audit-bygemini/archive/refs/heads/main.zip)。撳綠色 **Code → Download ZIP** 都係同一個檔案。如果電腦自動解壓咗，上載個資料夾都得。
+1. **下載：** [geo-site-audit-bygemini.zip](https://github.com/cherywsu/geo-site-audit-bygemini/releases/latest/download/geo-site-audit-bygemini.zip)。如果電腦自動解壓咗，上載個資料夾都得。
 2. **上載：** 用電腦打開 [Google Gemini](https://gemini.google.com)，入 **Skills**，撳 **Create → Upload**，再揀個 ZIP。見到個 skill 打開咗，撳 **Create** 儲存。（手機 app 上載唔到。）
 3. **開始：** 開個新對話，貼上你個網站連結，叫佢做 GEO 體檢。下面有現成指令可以直接抄。
+
+**用 Microsoft Copilot？** 下載第 1 步同一個 ZIP，喺 Copilot 打開 **Upload skill**，揀個 ZIP，再撳 **Upload**。唔好用綠色 **Code → Download ZIP**，因為 GitHub 會喺資料夾名加咗「-main」，Copilot 唔收。
 
 ---
 
